@@ -1,0 +1,9 @@
+# VM disk images and ISOs (large, downloadable/generated at runtime)
+DiskHolder/*.iso
+DiskHolder/*.qcow2
+DiskHolder/*.img
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
